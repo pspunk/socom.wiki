@@ -17,6 +17,7 @@
   
 4. Add the following line to the bottom of the text file and save changes.  
 `104.237.9.163	socomftb2.psp.online.scea.com`  
+  
 ![](https://i.gyazo.com/e60c9b4b7e1113f03b352aca16323986.png)  
   
 5. Launch PPSSPP and change the following settings in the networking tab:  
