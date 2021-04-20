@@ -27,7 +27,7 @@
   
 6. Double check the following settings in PPSSPP to ensure the games run smoothly:  
 - Turn off Fast memory in system settings tab  
-- Disable Alternative speed in graphics tab  
+- Disable Alternative speed and Frame skipping in graphics tab  
 - Bind only the original PSP buttons to your controller and disable any other bindings like Rapid-fire, Unthrottle, Speed toggle, Alt speed, and Rewind  
   
 7. Launch Socom FTB 2 and enter Infrastructure mode. Select the SOCOM FTB2 Online server and enter in a username and password for your login. You will use these credentials in the future to sign in to the server.  Agree to the updated terms and save your login information. 
