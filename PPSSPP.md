@@ -24,6 +24,7 @@
 - Enable Networking/WLAN  
 - Enable UPnP  
 - UPnP use original port  
+  
 ![](https://i.gyazo.com/49e5bf7ea696690557955d283f88c365.png)  
   
 6. Double check the following settings in PPSSPP to ensure the games run smoothly:  
