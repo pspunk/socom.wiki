@@ -2,8 +2,7 @@
   
 ## Setup  
   
-1. Download the Socom Fireteam Bravo 2 1006 patched ISO from https://static.socom.cc/.  
-Transfer it to your Vita in ux0:/pspemu/ISO/  
+1. Download Socom Fireteam Bravo 2 and transfer it to your Vita in ux0:/pspemu/ISO/.  
   
 2. Open the Vita settings app. Select the WiFi you plan on using and go to advanced settings. Change the primary DNS to `104.237.9.163` and leave the secondary DNS blank. Take a note of all the settings listed on this page, they will need to be exactly the same for the Adrenaline network settings.   
   
