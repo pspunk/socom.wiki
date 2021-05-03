@@ -17,8 +17,7 @@ Make sure your WiFi has the following:
 
 ## Setup  
   
-1. Download the Socom Fireteam Bravo 2 1006 patched ISO from https://static.socom.cc/.  
-Transfer it to your PSP in the /ISO/ folder.  
+1. Download the Socom Fireteam Bravo 2 and transfer it to your PSP in the /ISO/ folder.  
     
 2. Go to network settings on your PSP. Choose Infrastructure mode and add your WiFi. Under the IP Address settings choose automatic. Under DNS settings choose manual. Change the primary DNS to `104.237.9.163` and leave the secondary DNS blank.  
   
