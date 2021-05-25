@@ -19,7 +19,7 @@ Make sure your WiFi has the following:
   
 1. Download Socom Fireteam Bravo 2 and transfer it to your PSP in the /ISO/ folder.  
     
-2. Go to network settings on your PSP. Choose Infrastructure mode and add your WiFi. Under the IP Address settings choose automatic. Under DNS settings choose manual. Change the primary DNS to `104.237.9.163` and leave the secondary DNS blank.  
+2. Go to network settings on your PSP. Choose Infrastructure mode and add your WiFi. Under the IP Address settings choose automatic. Under DNS settings choose manual. Change the primary DNS to `74.208.42.229` and leave the secondary DNS blank.  
   
 ![](https://i.gyazo.com/97e5667fc02c922e3946002b71c0080c.png)  
   
