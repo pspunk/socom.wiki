@@ -9,16 +9,16 @@
 
 1. Download the PPSSPP build above and extract it anywhere on your computer.  
   
-2. Download the Socom Fireteam Bravo 2 1006 patched ISO from https://static.socom.cc/.  
+2. Download Socom Fireteam Bravo 2 ISO.
   
 3. Navigate to `C:\Windows\System32\drivers\etc\` and open the hosts file with a text editor.  
   
 ![](https://i.gyazo.com/d65a361d8b854ee27de16636dce5b6bd.png)  
   
 4. Add the following line to the bottom of the text file and save changes.  
-`104.237.9.163	socomftb2.psp.online.scea.com`  
+`74.208.42.229	socomftb2.psp.online.scea.com`  
   
-![](https://i.gyazo.com/e60c9b4b7e1113f03b352aca16323986.png)  
+![](https://i.gyazo.com/c93e4a26532d252d7812e5d5376d7e69.png)  
   
 5. Launch PPSSPP and change the following settings in the networking tab:  
 - Enable Networking/WLAN  
